@@ -1,0 +1,6 @@
+services:
+  library-app:
+    build: .
+    container_name: lib-sys
+    ports:
+      - "8080:8080"
